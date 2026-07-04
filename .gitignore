@@ -1,0 +1,30 @@
+# Byte-compiled / cache files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Pickled model files (ignored by default, except the final saved model)
+*.pkl
+!models/best_model.pkl
+
+# Build artifacts
+build/
+dist/
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
